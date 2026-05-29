@@ -1,0 +1,15 @@
+.custom-table{
+    border: 1px solid;
+    margin: 20px;
+    border-collapse: collapse;
+    width: 80%;
+    text-align: left;
+}
+.custom-table th, .custom-table td{
+    border: 1px solid;
+    padding: 10px;
+}
+.custom-table th{
+    background-color: blue;
+    color: white;
+}
